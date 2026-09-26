@@ -1,0 +1,5 @@
+# This public repository is for binary releases only.
+# Keep source code and local files out by default.
+*
+!.gitignore
+!README.md
